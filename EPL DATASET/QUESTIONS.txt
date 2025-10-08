@@ -1,0 +1,5 @@
+1. Read the data into RDD 
+2. Which season has the highest number of goals
+3. Which season has the lowest number of goals 
+4. which team has the highest average goals per season (Total goals score/seasons played)
+5. Find out the probabilities (Manchester United Wins), (Manchester United Loses), and P(Manchester United Draws). This includes all the results both home and away.

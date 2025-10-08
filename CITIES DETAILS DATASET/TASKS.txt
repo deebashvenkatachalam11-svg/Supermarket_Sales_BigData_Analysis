@@ -1,0 +1,15 @@
+Cities - dataset
+( Complete the task with 4 partitions)
+
+# Task 1: Split rows into columns and create tuples (City_Name, Country, Population)
+# Task 2: Display first 10 records using show()
+
+Transformations 
+# Task 3: Extract list of unique countries
+# Task 4: Count the number of cities per country using reduceByKey
+# Task 5: Find the top 5 most populous cities
+
+Aggregation:
+# Task 6: Compute total population per country
+# Task 7: Compute average population of cities per country
+# Task 8: Find the country with the highest average city population
